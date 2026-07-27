@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laron Vault Co. | Coin Rolls & Collectibles</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+            color: #222;
+            text-align: center;
+        }
+        header {
+            background-color: #111;
+            color: white;
+            padding: 30px 20px;
+        }
+        h1 {
+            margin: 0;
+            font-size: 2.2rem;
+            letter-spacing: 2px;
+        }
+        p.subtitle {
+            margin-top: 8px;
+            color: #bbb;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+        .card {
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        }
+        .card img {
+            max-width: 220px !important;
+            width: 100% !important;
+            height: auto !important;
+            border-radius: 10px;
+            display: block;
+            margin: 0 auto 15px auto;
+        }
+        .price {
+            font-weight: bold;
+            color: #444;
+            font-size: 1.1rem;
+            margin: 10px 0;
+        }
+        .buy-btn {
+            background: #111;
+            color: white;
+            padding: 10px 18px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>LARON VAULT CO.</h1>
+        <p class="subtitle">Coin Rolls, Vintage Currency & Collectibles</p>
+    </header>
+
+    <div class="container">
+        <h2>Featured Items</h2>
+        <div class="grid">
+            
+            <div class="card">
+                <img src="penny-rolls-1.jpg" alt="Unopened Penny Roll Stack">
+                <h3>Bulk Penny Rolls (Triangle Stack)</h3>
+                <p class="price">$0.50 / Roll</p>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+
+            <div class="card">
+                <img src="penny-rolls-2.jpg" alt="50 cent Penny Rolls">
+                <h3>50¢ Wrapped Penny Rolls</h3>
+                <p class="price">$0.50 / Roll</p>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
